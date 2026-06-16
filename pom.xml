@@ -16,6 +16,8 @@
             <groupId>castro.framework</groupId>
             <artifactId>framework</artifactId>
             <version>1.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/framework-v1.0.jar</systemPath>
         </dependency>
     </dependencies>
     <build>
@@ -40,6 +42,9 @@
                 <configuration>
                     <mainClass>castro.main.Main</mainClass>
                     <includeProjectDependencies>true</includeProjectDependencies>
+                    <additionalClasspathElements>
+                        <additionalClasspathElement>${project.basedir}/libs/framework-v1.0.jar</additionalClasspathElement>
+                    </additionalClasspathElements>
                 </configuration>
             </plugin>
         </plugins>
